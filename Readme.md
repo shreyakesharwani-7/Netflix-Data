@@ -72,15 +72,7 @@ These questions were explored using Python and visualized with Matplotlib and Se
 
 ---
 
-## 📈 Visualizations Used
 
-* Count Plot
-* Bar Chart
-* Histogram
-* Line Plot
-* Heatmap
-* Box Plot
-* Distribution Plot
 
 ---
 
