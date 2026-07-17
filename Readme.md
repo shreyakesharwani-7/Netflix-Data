@@ -1,8 +1,8 @@
-\# 📺 Netflix Data Analysis using Python
+ 📺 Netflix Data Analysis using Python
 
 
 
-\## 📌 Project Overview
+ 📌 Project Overview
 
 
 
@@ -14,11 +14,9 @@ The project was developed in \*\*Jupyter Notebook\*\* using \*\*Pandas, NumPy, M
 
 
 
-\---
 
 
-
-\## 🎯 Objectives
+ 🎯 Objectives
 
 
 
@@ -32,7 +30,7 @@ The project was developed in \*\*Jupyter Notebook\*\* using \*\*Pandas, NumPy, M
 
 
 
-\---
+
 
 
 
